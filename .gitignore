@@ -29,3 +29,9 @@ __pycache__/
 /tools/**/*.png
 /tools/**/*.csv
 /tools/**/*.log
+
+# Personal study, handoff, review, and resume notes (local D-drive only; not tracked)
+项目简历版.md
+FAST-LIO2研究路线与进度.md
+FAST-LIO2迭代记录与会话交接.md
+FAST-LIO2问题处理与改进复盘.md
