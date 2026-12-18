@@ -1,4 +1,6 @@
 #include <fstream>
+#include <atomic>
+#include <std_srvs/Trigger.h>
 #include <math.h>
 #include <vector>
 #include <mutex>
@@ -79,6 +81,29 @@ std::queue<sensor_msgs::PointCloud2ConstPtr> fullResBuf;
 std::queue<sensor_msgs::NavSatFix::ConstPtr> gpsBuf;
 std::queue<std::pair<int, int> > scLoopICPBuf;
 
+// Admission and stop are serialized with SC detection; queues use mBuf.
+std::atomic<bool> stopping{false}, lcdStopped{false};
+std::mutex admissionMutex;
+// Preserve ROS-time scheduling, but allow termination when /clock is frozen.
+class InterruptibleRate {
+    ros::Time start_;
+    ros::Duration period_;
+public:
+    explicit InterruptibleRate(double hz):start_(ros::Time::now()),period_(1.0/hz) {}
+    bool sleep() {
+        auto now=ros::Time::now();
+        auto end=start_+period_;
+        if(now<start_) end=now+period_;
+        start_=end;
+        if(now>end+period_) start_=now;
+        while(!stopping && ros::ok()) {
+            const auto current=ros::Time::now();
+            if(current>=end || current<now) return true;
+            std::this_thread::sleep_for(std::chrono::milliseconds(5));
+        }
+        return false;
+    }
+};
 std::mutex mBuf;
 std::mutex mKF;
 
@@ -92,10 +117,10 @@ std::vector<pcl::PointCloud<PointType>::Ptr> keyframeLaserClouds;
 std::vector<Pose6D> keyframePoses;
 std::vector<Pose6D> keyframePosesUpdated;
 std::vector<double> keyframeTimes;
-int recentIdxUpdated = 0;
+std::atomic<int> recentIdxUpdated{0};
 
 gtsam::NonlinearFactorGraph gtSAMgraph;
-bool gtSAMgraphMade = false;
+std::atomic<bool> gtSAMgraphMade{false};
 gtsam::Values initialEstimate;
 gtsam::ISAM2 *isam;
 gtsam::Values isamCurrentEstimate;
@@ -150,6 +175,7 @@ gtsam::Pose3 Pose6DtoGTSAMPose3(const Pose6D& p)
 void saveOdometryVerticesKITTIformat(std::string _filename)
 {
     // ref from gtsam's original code "dataset.cpp"
+    std::lock_guard<std::mutex> lock(mKF);
     std::fstream stream(_filename.c_str(), std::fstream::out);
     for(const auto& _pose6d: keyframePoses) {
         gtsam::Pose3 pose = Pose6DtoGTSAMPose3(_pose6d);
@@ -193,14 +219,14 @@ void saveOptimizedVerticesKITTIformat(gtsam::Values _estimates, std::string _fil
 void laserOdometryHandler(const nav_msgs::Odometry::ConstPtr &_laserOdometry)
 {
 	mBuf.lock();
-	odometryBuf.push(_laserOdometry);
+	if(!stopping) odometryBuf.push(_laserOdometry);
 	mBuf.unlock();
 } // laserOdometryHandler
 
 void laserCloudFullResHandler(const sensor_msgs::PointCloud2ConstPtr &_laserCloudFullRes)
 {
 	mBuf.lock();
-	fullResBuf.push(_laserCloudFullRes);
+	if(!stopping) fullResBuf.push(_laserCloudFullRes);
 	mBuf.unlock();
 } // laserCloudFullResHandler
 
@@ -208,7 +234,7 @@ void gpsHandler(const sensor_msgs::NavSatFix::ConstPtr &_gps)
 {
     if(useGPS) {
         mBuf.lock();
-        gpsBuf.push(_gps);
+        if(!stopping) gpsBuf.push(_gps);
         mBuf.unlock();
     }
 } // gpsHandler
@@ -492,12 +518,13 @@ void process_pg()
 {
     while(1)
     {
-		while ( !odometryBuf.empty() && !fullResBuf.empty() )
+		while (true)
         {
             //
             // pop and check keyframe is or not  
             // 
 			mBuf.lock();       
+            if(odometryBuf.empty() || fullResBuf.empty()) { mBuf.unlock(); break; }
             while (!odometryBuf.empty() && odometryBuf.front()->header.stamp.toSec() < fullResBuf.front()->header.stamp.toSec())
                 odometryBuf.pop();
             if (odometryBuf.empty())
@@ -640,6 +667,7 @@ void process_pg()
         // pub path and point cloud in another thread
 
         // wait (must required for running the while loop)
+        if(stopping) break; // All available odom/cloud pairs have been drained.
         std::chrono::milliseconds dura(backendParameters.worker_sleep_ms);
         std::this_thread::sleep_for(dura);
     }
@@ -647,6 +675,9 @@ void process_pg()
 
 void performSCLoopClosure(void)
 {
+    std::lock_guard<std::mutex> admission(admissionMutex);
+    if(stopping || !ros::ok()) return;
+    std::lock_guard<std::mutex> keyframes(mKF);
     if( int(keyframePoses.size()) < scManager.NUM_EXCLUDE_RECENT) // do not try too early 
         return;
 
@@ -658,6 +689,7 @@ void performSCLoopClosure(void)
         cout << "Loop detected! - between " << prev_node_idx << " and " << curr_node_idx << "" << endl;
 
         mBuf.lock();
+        if(stopping || !ros::ok()) { mBuf.unlock(); return; }
         scLoopICPBuf.push(std::pair<int, int>(prev_node_idx, curr_node_idx));
         // addding actual 6D constraints in the other thread, icp_calculation.
         mBuf.unlock();
@@ -667,10 +699,10 @@ void performSCLoopClosure(void)
 void process_lcd(void)
 {
     float loopClosureFrequency = backendParameters.loop_frequency; // can change 
-    ros::Rate rate(loopClosureFrequency);
+    InterruptibleRate rate(loopClosureFrequency);
     while (ros::ok())
     {
-        rate.sleep();
+        if(!rate.sleep()) break;
         performSCLoopClosure();
         // performRSLoopClosure(); // TODO
     }
@@ -680,13 +712,10 @@ void process_icp(void)
 {
     while(1)
     {
-		while ( !scLoopICPBuf.empty() )
+		while (true)
         {
-            if( scLoopICPBuf.size() > size_t(backendParameters.icp_backlog_warning) ) {
-                ROS_WARN("Too many loop clousre candidates to be ICPed is waiting ... Do process_lcd less frequently (adjust loopClosureFrequency)");
-            }
-
-            mBuf.lock(); 
+            mBuf.lock();
+            if(scLoopICPBuf.empty()) { mBuf.unlock(); break; }
             std::pair<int, int> loop_idx_pair = scLoopICPBuf.front();
             scLoopICPBuf.pop();
             mBuf.unlock(); 
@@ -704,6 +733,7 @@ void process_icp(void)
         }
 
         // wait (must required for running the while loop)
+        if(stopping && lcdStopped) break;
         std::chrono::milliseconds dura(backendParameters.worker_sleep_ms);
         std::this_thread::sleep_for(dura);
     }
@@ -712,9 +742,9 @@ void process_icp(void)
 void process_viz_path(void)
 {
     float hz = backendParameters.path_frequency; 
-    ros::Rate rate(hz);
+    InterruptibleRate rate(hz);
     while (ros::ok()) {
-        rate.sleep();
+        if(!rate.sleep()) break;
         if(recentIdxUpdated > 1) {
             pubPath();
         }
@@ -724,9 +754,9 @@ void process_viz_path(void)
 void process_isam(void)
 {
     float hz = backendParameters.isam_frequency; 
-    ros::Rate rate(hz);
+    InterruptibleRate rate(hz);
     while (ros::ok()) {
-        rate.sleep();
+        if(!rate.sleep()) break;
         if( gtSAMgraphMade ) {
             mtxPosegraph.lock();
             runISAM2opt();
@@ -768,9 +798,9 @@ void pubMap(void)
 void process_viz_map(void)
 {
     float vizmapFrequency = backendParameters.map_frequency; // 0.1 means run onces every 10s
-    ros::Rate rate(vizmapFrequency);
+    InterruptibleRate rate(vizmapFrequency);
     while (ros::ok()) {
-        rate.sleep();
+        if(!rate.sleep()) break;
         if(recentIdxUpdated > 1) {
             pubMap();
         }
@@ -861,7 +891,45 @@ int main(int argc, char **argv)
 	std::thread viz_map {process_viz_map}; // visualization - map (low frequency because it is heavy)
 	std::thread viz_path {process_viz_path}; // visualization - path (high frequency)
 
- 	ros::spin();
-
-	return 0;
+     bool quiesced=false, queuesDrained=false;
+    auto quiesce=[&]() {
+        if(quiesced) return;
+        {
+            std::lock_guard<std::mutex> admission(admissionMutex);
+            std::lock_guard<std::mutex> queues(mBuf);
+            stopping=true;
+            std::cout << "SCPGO_STOP_ADMISSION wall_ns=" << std::chrono::duration_cast<std::chrono::nanoseconds>(std::chrono::system_clock::now().time_since_epoch()).count() << std::endl;
+        }
+        subLaserCloudFullRes.shutdown(); subLaserOdometry.shutdown(); subGPS.shutdown();
+        lc_detection.join(); lcdStopped=true;
+        isam_update.join(); viz_map.join(); viz_path.join();
+        posegraph_slam.join(); icp_calculation.join();
+        {
+            std::lock_guard<std::mutex> graph(mtxPosegraph);
+            // Consume remaining factors once; do not optimize an already-drained graph again.
+            if(!gtSAMgraph.empty() || !initialEstimate.empty()) runISAM2opt();
+            if(!isamCurrentEstimate.empty()) {
+                saveOptimizedVerticesKITTIformat(isamCurrentEstimate, pgKITTIformat);
+                saveOdometryVerticesKITTIformat(odomKITTIformat);
+            }
+        }
+        pgTimeSaveStream.flush(); pgTimeSaveStream.close();
+        {
+            std::lock_guard<std::mutex> queues(mBuf);
+            queuesDrained=odometryBuf.empty() && fullResBuf.empty() && scLoopICPBuf.empty();
+            std::cout << "SCPGO_QUIESCED: joined=6 remaining_odom=" << odometryBuf.size()
+                << " remaining_cloud=" << fullResBuf.size() << " remaining_icp=" << scLoopICPBuf.size()
+                << " vertices=" << isamCurrentEstimate.size() << std::endl;
+        }
+        quiesced=true;
+    };
+    auto serviceCallback=boost::function<bool(std_srvs::Trigger::Request&,std_srvs::Trigger::Response&)>(
+        [&](std_srvs::Trigger::Request&,std_srvs::Trigger::Response& response) {
+            quiesce(); response.success=queuesDrained; response.message=queuesDrained ? "Six workers joined; queues drained; graph saved. Input admission is closed." : "Six workers joined and available pairs saved, but unmatched odometry/cloud messages remain. Inspect remaining queue counts; do not mark input/output complete."; return true;
+        });
+    ros::ServiceServer quiesceService=nh.advertiseService("quiesce",serviceCallback);
+    ros::spin();
+    quiesce();
+    delete isam;
+    return 0;
 }
