@@ -1,0 +1,324 @@
+{
+  "common_keyframes_plotted": 281,
+  "points_plotted": [
+    149075,
+    149075,
+    149075
+  ],
+  "common_xy_bounds": [
+    -20.132823500875304,
+    73.57447146540358,
+    -35.871466220209896,
+    37.69561606571256
+  ],
+  "map_png_sha256": "ec01f3dcc8e6f8bace750c3f4ca0dc2302c308224f609ebc161ad1fc704e8170",
+  "diag_png_sha256": "e85fde7b960c657ac2e883e4a0afa0e1866e337e954ea7b16d31cd731b5b1896",
+  "arms": [
+    {
+      "label": "Original B (ext=off, gyr=0.1)",
+      "updated_frames": 2930,
+      "closed": {
+        "status": "CLOSED_INPUT_VERIFIED_PENDING_OUTPUT_AUDIT",
+        "frontend_exit": 0,
+        "recorder_exit": 0,
+        "player_exit": 0,
+        "elapsed_s": 284.953705809,
+        "wall_ns": 1794921152973436886
+      },
+      "input_receipts": {
+        "pass": true,
+        "counts": [
+          2933,
+          59655
+        ]
+      },
+      "anchors": {
+        "window_10_259": {
+          "dt_a_ms": 0.0,
+          "dt_b_ms": 0.0,
+          "trans_err_m": 6.7378,
+          "rot_err_deg": 6.277,
+          "dxyz_m": [
+            -3.4104,
+            -3.9312,
+            4.2794
+          ],
+          "est_rpy_deg": [
+            1.59,
+            1.74,
+            3.71
+          ],
+          "ref_rpy_deg": [
+            -0.29,
+            -0.05,
+            -2.03
+          ],
+          "dyaw_deg": 5.75
+        },
+        "doorway_15_243": {
+          "dt_a_ms": 0.0,
+          "dt_b_ms": 0.0,
+          "trans_err_m": 6.6675,
+          "rot_err_deg": 6.852,
+          "dxyz_m": [
+            -5.0672,
+            -0.2897,
+            4.3239
+          ],
+          "est_rpy_deg": [
+            2.5,
+            -0.53,
+            6.17
+          ],
+          "ref_rpy_deg": [
+            0.35,
+            -0.26,
+            -0.32
+          ],
+          "dyaw_deg": 6.49
+        }
+      },
+      "end_0_280_dist_m": 6.4825,
+      "z_span_m": 5.808,
+      "grav_tilt_end_deg": 3.87,
+      "ext_rpy_final_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "sum_obs_dz_15_243_deg": 5.838,
+      "turns": {
+        "Turn1": {
+          "imu_z": -83.923,
+          "obs_z": 1.959
+        },
+        "Turn2": {
+          "imu_z": -75.383,
+          "obs_z": 2.748
+        },
+        "Turn3": {
+          "imu_z": -75.774,
+          "obs_z": 2.66
+        },
+        "Turn4": {
+          "imu_z": -43.013,
+          "obs_z": 0.198
+        },
+        "T2_wall": {
+          "imu_z": -22.934,
+          "obs_z": 2.394
+        },
+        "T3_wall": {
+          "imu_z": -33.785,
+          "obs_z": 2.447
+        }
+      }
+    },
+    {
+      "label": "ext=on, gyr=0.1",
+      "updated_frames": 2930,
+      "closed": {
+        "status": "CLOSED_INPUT_VERIFIED_PENDING_OUTPUT_AUDIT",
+        "frontend_exit": 0,
+        "recorder_exit": 0,
+        "player_exit": 0,
+        "elapsed_s": 327.167556923,
+        "wall_ns": 1797404730400778338,
+        "clock_topic_s_before_stop": 1737472327.6546018,
+        "bag_end_s": 1737472315.5993257,
+        "clock_tail_gate_pass": true
+      },
+      "input_receipts": {
+        "pass": true,
+        "counts": [
+          2933,
+          59655
+        ]
+      },
+      "anchors": {
+        "window_10_259": {
+          "dt_a_ms": 0.0,
+          "dt_b_ms": 0.0,
+          "trans_err_m": 5.699,
+          "rot_err_deg": 4.625,
+          "dxyz_m": [
+            -4.7481,
+            -3.1125,
+            0.4966
+          ],
+          "est_rpy_deg": [
+            -0.29,
+            0.5,
+            2.56
+          ],
+          "ref_rpy_deg": [
+            -0.29,
+            -0.05,
+            -2.03
+          ],
+          "dyaw_deg": 4.59
+        },
+        "doorway_15_243": {
+          "dt_a_ms": 0.0,
+          "dt_b_ms": 0.0,
+          "trans_err_m": 5.5154,
+          "rot_err_deg": 5.933,
+          "dxyz_m": [
+            -5.372,
+            1.1209,
+            0.5519
+          ],
+          "est_rpy_deg": [
+            0.36,
+            0.58,
+            5.56
+          ],
+          "ref_rpy_deg": [
+            0.35,
+            -0.26,
+            -0.32
+          ],
+          "dyaw_deg": 5.87
+        }
+      },
+      "end_0_280_dist_m": 5.2604,
+      "z_span_m": 3.081,
+      "grav_tilt_end_deg": 2.22,
+      "ext_rpy_final_deg": [
+        -0.601,
+        -0.476,
+        1.086
+      ],
+      "sum_obs_dz_15_243_deg": 3.312,
+      "turns": {
+        "Turn1": {
+          "imu_z": -83.809,
+          "obs_z": 1.238
+        },
+        "Turn2": {
+          "imu_z": -75.393,
+          "obs_z": 2.403
+        },
+        "Turn3": {
+          "imu_z": -75.758,
+          "obs_z": 2.944
+        },
+        "Turn4": {
+          "imu_z": -43.015,
+          "obs_z": 0.157
+        },
+        "T2_wall": {
+          "imu_z": -22.936,
+          "obs_z": 2.125
+        },
+        "T3_wall": {
+          "imu_z": -33.774,
+          "obs_z": 2.164
+        }
+      }
+    },
+    {
+      "label": "Plan A (ext=on, gyr=0.001, bg=1e-6)",
+      "updated_frames": 2930,
+      "closed": {
+        "status": "CLOSED_INPUT_VERIFIED_PENDING_OUTPUT_AUDIT",
+        "frontend_exit": 0,
+        "recorder_exit": 0,
+        "player_exit": 0,
+        "elapsed_s": 319.41276749599996,
+        "wall_ns": 1797423549551635446,
+        "clock_topic_s_before_stop": 1737472328.6819258,
+        "bag_end_s": 1737472315.5993257,
+        "clock_tail_gate_pass": true
+      },
+      "input_receipts": {
+        "pass": true,
+        "counts": [
+          2933,
+          59655
+        ]
+      },
+      "anchors": {
+        "window_10_259": {
+          "dt_a_ms": 0.0,
+          "dt_b_ms": 0.0,
+          "trans_err_m": 3.6404,
+          "rot_err_deg": 2.829,
+          "dxyz_m": [
+            -1.4612,
+            -2.6557,
+            2.016
+          ],
+          "est_rpy_deg": [
+            1.43,
+            1.12,
+            -0.09
+          ],
+          "ref_rpy_deg": [
+            -0.29,
+            -0.05,
+            -2.03
+          ],
+          "dyaw_deg": 1.94
+        },
+        "doorway_15_243": {
+          "dt_a_ms": 0.0,
+          "dt_b_ms": 0.0,
+          "trans_err_m": 3.7097,
+          "rot_err_deg": 3.664,
+          "dxyz_m": [
+            -2.9944,
+            -0.8729,
+            2.0083
+          ],
+          "est_rpy_deg": [
+            2.03,
+            -0.12,
+            2.93
+          ],
+          "ref_rpy_deg": [
+            0.35,
+            -0.26,
+            -0.32
+          ],
+          "dyaw_deg": 3.25
+        }
+      },
+      "end_0_280_dist_m": 3.7141,
+      "z_span_m": 4.581,
+      "grav_tilt_end_deg": 3.45,
+      "ext_rpy_final_deg": [
+        -0.992,
+        -0.54,
+        0.526
+      ],
+      "sum_obs_dz_15_243_deg": 3.266,
+      "turns": {
+        "Turn1": {
+          "imu_z": -83.815,
+          "obs_z": 1.24
+        },
+        "Turn2": {
+          "imu_z": -75.53,
+          "obs_z": 1.667
+        },
+        "Turn3": {
+          "imu_z": -75.956,
+          "obs_z": 1.568
+        },
+        "Turn4": {
+          "imu_z": -43.1,
+          "obs_z": 0.226
+        },
+        "T2_wall": {
+          "imu_z": -22.958,
+          "obs_z": 1.473
+        },
+        "T3_wall": {
+          "imu_z": -33.826,
+          "obs_z": 1.726
+        }
+      }
+    }
+  ]
+}

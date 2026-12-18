@@ -1,0 +1,226 @@
+{
+  "scope": "Read-only audit; no repeat playback or estimator run",
+  "first_divergent_frame": {
+    "scan_id": "1391",
+    "relative_s": 138.99994945526123,
+    "columns": [
+      "post_px",
+      "post_py",
+      "post_pz",
+      "post_qx",
+      "post_qy",
+      "post_qz",
+      "post_qw",
+      "post_vx",
+      "post_vy",
+      "post_vz",
+      "post_P00",
+      "post_P01",
+      "post_P02",
+      "post_P10",
+      "post_P11",
+      "post_P12",
+      "post_P20",
+      "post_P21",
+      "post_P22"
+    ],
+    "differences": {
+      "post_px": [
+        "61.236869014935095",
+        "61.236884056417423"
+      ],
+      "post_py": [
+        "11.472451690442309",
+        "11.472459937342544"
+      ],
+      "post_pz": [
+        "0.16701173101946321",
+        "0.16702452164615092"
+      ],
+      "post_qx": [
+        "-0.023031004287642574",
+        "-0.023012593679546466"
+      ],
+      "post_qy": [
+        "-0.013641339878975636",
+        "-0.013624829560608441"
+      ],
+      "post_qz": [
+        "0.69283848877443388",
+        "0.69283748914096155"
+      ],
+      "post_qw": [
+        "0.72059580567775816",
+        "0.72059766735137465"
+      ],
+      "post_vx": [
+        "0.10095461982148714",
+        "0.10101560122458764"
+      ],
+      "post_vy": [
+        "0.93578848364371736",
+        "0.9358140890642066"
+      ],
+      "post_vz": [
+        "-0.055863685289967407",
+        "-0.055833242892672399"
+      ],
+      "post_P00": [
+        "1.388731784886462e-05",
+        "1.3886690325595816e-05"
+      ],
+      "post_P01": [
+        "-8.460889934716195e-07",
+        "-8.4527063712722782e-07"
+      ],
+      "post_P02": [
+        "7.6778609933471323e-08",
+        "7.7147140732683897e-08"
+      ],
+      "post_P10": [
+        "-8.4608899347161643e-07",
+        "-8.452706371272239e-07"
+      ],
+      "post_P11": [
+        "6.6872313321100345e-06",
+        "6.6872502728122982e-06"
+      ],
+      "post_P12": [
+        "2.9704869443922523e-07",
+        "2.9742450870322684e-07"
+      ],
+      "post_P20": [
+        "7.6778609933469682e-08",
+        "7.7147140732683183e-08"
+      ],
+      "post_P21": [
+        "2.9704869443919993e-07",
+        "2.9742450870320471e-07"
+      ],
+      "post_P22": [
+        "1.4322085294072226e-05",
+        "1.4322523131097586e-05"
+      ]
+    }
+  },
+  "identical_frame_prefix_count": 1390,
+  "first_divergent_observation": {
+    "scan_id": "1391",
+    "call": "3",
+    "relative_s": 138.99994945526123,
+    "rematch": 1,
+    "changed_columns": [
+      "fit_abs_p50",
+      "accepted_abs_p50",
+      "G00",
+      "G01",
+      "G02",
+      "G03",
+      "G04",
+      "G05",
+      "G11",
+      "G12",
+      "G13",
+      "G14",
+      "G15",
+      "G22",
+      "G23",
+      "G24",
+      "G25",
+      "G33",
+      "G34",
+      "G35",
+      "G44",
+      "G45",
+      "G55",
+      "g0",
+      "g1",
+      "g2",
+      "g3",
+      "g4",
+      "g5"
+    ],
+    "same_entry_pose": true,
+    "same_rejection_and_acceptance_counts": true,
+    "first_two_calls_exact": true,
+    "same_deskewed_body_XYZI": true
+  },
+  "pre_target_max_position_difference_m": 0.7037122980057353,
+  "target_prior_position_difference_m": 0.8117429756901418,
+  "range_nonzero_scan_ids": [
+    "1543"
+  ],
+  "target_original_vs_new_downsampled": [
+    403,
+    410
+  ],
+  "divergence_thresholds": {
+    "0.001": {
+      "scan_id": "1394",
+      "relative_s": 139.30026960372925,
+      "difference_m": 0.001764631117008146
+    },
+    "0.01": {
+      "scan_id": "1442",
+      "relative_s": 144.09982657432556,
+      "difference_m": 0.01116830956927231
+    },
+    "0.1": {
+      "scan_id": "1533",
+      "relative_s": 153.20043540000916,
+      "difference_m": 0.1770604938760769
+    },
+    "1": {
+      "scan_id": "1543",
+      "relative_s": 154.2004930973053,
+      "difference_m": 1.1710334929679012
+    },
+    "10": {
+      "scan_id": "1587",
+      "relative_s": 158.59982347488403,
+      "difference_m": 10.096264995880919
+    },
+    "100": {
+      "scan_id": "1725",
+      "relative_s": 172.40049958229065,
+      "difference_m": 100.11817544096604
+    }
+  },
+  "maximum_position_difference_m": 706.9826593156718,
+  "terminal_position_difference_m": 687.656691729616,
+  "integrity": {
+    "active_bags": [],
+    "diagnostic_frames": 4036,
+    "observations": 15746,
+    "odometry_count": 4034,
+    "world_cloud_count": 4034,
+    "body_cloud_count": 4034,
+    "native_pcd_points": 22253364,
+    "native_pcd_size": 712107903,
+    "native_header_payload_valid": true,
+    "native_XYZI_finite": true,
+    "native_XYZI_exactly_equal_all_recorded_world_scans": true,
+    "all_odom_world_body_header_sequences_equal": true,
+    "last_output_header_ns": 1737471929860127687
+  },
+  "late_stop": {
+    "user_duration_s": 735.304126,
+    "selected_topic_duration_s": 403.739887,
+    "display_extra_duration_s": 331.564239,
+    "clock_messages_after_last_odometry_receipt": 30397,
+    "last_recorded_clock_minus_last_odometry_header_s": 318.994519537,
+    "odometry_messages_after_last_output_header": 0,
+    "last_world_receipt_minus_last_odometry_receipt_s": 0.0,
+    "note": "Full odometry/world/body counts and header sequences match expected extent; keep-alive clock continues, no extra odometry or repeated scan sequence was recorded. This does not prove every original input was internally consumed."
+  },
+  "shutdown_log_evidence": [
+    "[roslaunch][INFO] 2026-11-08 12:13:02,309: [laserMapping-1] sending SIGINT to pgid [311]",
+    "[roslaunch][INFO] 2026-11-08 12:13:09,031: process[laserMapping-1]: SIGINT killed with return value 0"
+  ],
+  "causal_status": "INVALID_PRE_TARGET_GEOMETRY_DIVERGENCE",
+  "interpretation": "Range activates only on scan1543; first difference already occurs at scan1391 rematching with identical entry pose, preceding calls and deskewed scan. Exact nearest supports/map snapshot were not recorded at1391, so the internal cause of different matching geometry remains unresolved.",
+  "limits": [
+    "The hundreds-of-meters change is not GT error and cannot be attributed to the 50m intervention.",
+    "Pre-target observation geometry differs across two different binaries. Added implementation or compilation effects have not been excluded; same-binary run-to-run nondeterminism is not established. Async rebuild, neighbor ordering and numerical effects remain hypotheses."
+  ]
+}

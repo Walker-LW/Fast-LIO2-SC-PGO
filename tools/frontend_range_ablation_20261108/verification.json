@@ -1,0 +1,28 @@
+{
+  "status": "BUILT_TESTED_PREPARED_NOT_RUN",
+  "diagnostic_binary_sha256": "3b9dc0261672c2b9cd85c69a6184cfa8455c73da296f86fcc0ba5628656c8123",
+  "parameter": "observation/max_range_m",
+  "default_disabled_value": 0,
+  "prepared_value_m": 50,
+  "target_begin_ns": "1737471680460931328",
+  "experiment_selector": "experiment/range_target_begin_ns; 0=all scans, otherwise one timestamp within 1000ns",
+  "prepared_scope": "one target scan only",
+  "source_delta": "Three insertion sites relative to previous diagnostic source; reversible reconstruction verified",
+  "tests_passed": [
+    "Independent actual frontend C++ build",
+    "Default disabled and finite nonnegative parameter validation",
+    "Exact 50m boundary and three-dimensional Euclidean distance",
+    "Target timestamp isolation and global-selector semantics",
+    "Range-rejected count and all-observations-excluded C++ log path",
+    "Actual C++ log fixture through general analysis and causal comparison",
+    "Injected pre-target state mismatch detected",
+    "Actual prepared launch and reference configuration equality",
+    "Executable resolution and dynamic libraries",
+    "Frozen start shell executed with mocked Docker; mount arguments verified; no container created",
+    "Frozen input hashes and shell syntax"
+  ],
+  "formal_algorithm_started": false,
+  "formal_data_replayed": false,
+  "real_prefix_equivalence_and_effect": "Pending manual run",
+  "experiment": "/home/lw/slam-research/results/diagnosis/corridor01-observation-range50-target-20261108-001"
+}

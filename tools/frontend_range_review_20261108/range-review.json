@@ -1,0 +1,309 @@
+{
+  "scope": "Exploratory maximum-range exposure and fixed-correspondence information checks; no new odometry/map/ICP optimization",
+  "caps_m": [
+    20.0,
+    30.0,
+    40.0,
+    50.0,
+    60.0,
+    80.0
+  ],
+  "range_definition": "Euclidean LiDAR-origin distance in already deskewed scan; whole sequence recovered from IMU-body XYZ using fixed extrinsic translation. Not raw firing-time range.",
+  "whole_sequence_exposure": [
+    {
+      "max_range_m": 20.0,
+      "retained_points": 21154229,
+      "total_points": 22253364,
+      "retained_point_fraction": 0.9506081417622971,
+      "per_scan_retained_fraction_median": 0.9607499686084697,
+      "per_scan_retained_fraction_p05": 0.8897284892590211,
+      "minimum_dense_retained_points": 767
+    },
+    {
+      "max_range_m": 30.0,
+      "retained_points": 21862902,
+      "total_points": 22253364,
+      "retained_point_fraction": 0.9824537988953042,
+      "per_scan_retained_fraction_median": 0.9957127708000149,
+      "per_scan_retained_fraction_p05": 0.9325531204295912,
+      "minimum_dense_retained_points": 769
+    },
+    {
+      "max_range_m": 40.0,
+      "retained_points": 22124285,
+      "total_points": 22253364,
+      "retained_point_fraction": 0.9941995736015463,
+      "per_scan_retained_fraction_median": 0.9993270520137337,
+      "per_scan_retained_fraction_p05": 0.973975315590992,
+      "minimum_dense_retained_points": 769
+    },
+    {
+      "max_range_m": 50.0,
+      "retained_points": 22220675,
+      "total_points": 22253364,
+      "retained_point_fraction": 0.9985310535521731,
+      "per_scan_retained_fraction_median": 0.9996671382185488,
+      "per_scan_retained_fraction_p05": 0.9892639727273893,
+      "minimum_dense_retained_points": 770
+    },
+    {
+      "max_range_m": 60.0,
+      "retained_points": 22241449,
+      "total_points": 22253364,
+      "retained_point_fraction": 0.9994645753334193,
+      "per_scan_retained_fraction_median": 0.9998164126794902,
+      "per_scan_retained_fraction_p05": 0.9936094294583212,
+      "minimum_dense_retained_points": 770
+    },
+    {
+      "max_range_m": 80.0,
+      "retained_points": 22244468,
+      "total_points": 22253364,
+      "retained_point_fraction": 0.999600240215367,
+      "per_scan_retained_fraction_median": 0.9998312805803948,
+      "per_scan_retained_fraction_p05": 0.9943258125167875,
+      "minimum_dense_retained_points": 770
+    }
+  ],
+  "window_fixed_correspondences": [
+    {
+      "max_range_m": 20.0,
+      "scans": 49,
+      "retained_accepted_fraction_median": 0.8776824034334764,
+      "retained_weak_information_fraction_median": 0.42057708737790683,
+      "retained_weak_information_fraction_p05": 0.11576422236502845,
+      "minimum_accepted": 26
+    },
+    {
+      "max_range_m": 30.0,
+      "scans": 49,
+      "retained_accepted_fraction_median": 0.9576059850374065,
+      "retained_weak_information_fraction_median": 0.4441007642676638,
+      "retained_weak_information_fraction_p05": 0.15445838279776797,
+      "minimum_accepted": 26
+    },
+    {
+      "max_range_m": 40.0,
+      "scans": 49,
+      "retained_accepted_fraction_median": 0.9775561097256857,
+      "retained_weak_information_fraction_median": 0.45361976226184136,
+      "retained_weak_information_fraction_p05": 0.16134995700096855,
+      "minimum_accepted": 26
+    },
+    {
+      "max_range_m": 50.0,
+      "scans": 49,
+      "retained_accepted_fraction_median": 0.9819004524886877,
+      "retained_weak_information_fraction_median": 0.45834176467657084,
+      "retained_weak_information_fraction_p05": 0.16497808254605292,
+      "minimum_accepted": 26
+    },
+    {
+      "max_range_m": 60.0,
+      "scans": 49,
+      "retained_accepted_fraction_median": 0.9959514170040485,
+      "retained_weak_information_fraction_median": 0.8582116747471931,
+      "retained_weak_information_fraction_p05": 0.4942550007134071,
+      "minimum_accepted": 26
+    },
+    {
+      "max_range_m": 80.0,
+      "scans": 49,
+      "retained_accepted_fraction_median": 1.0,
+      "retained_weak_information_fraction_median": 1.0,
+      "retained_weak_information_fraction_p05": 1.0,
+      "minimum_accepted": 26
+    },
+    {
+      "max_range_m": null,
+      "scans": 49,
+      "retained_accepted_fraction_median": 1.0,
+      "retained_weak_information_fraction_median": 1.0,
+      "retained_weak_information_fraction_p05": 1.0,
+      "minimum_accepted": 26
+    }
+  ],
+  "scan1543_fixed_correspondences": [
+    {
+      "scan_id": "1543",
+      "relative_s": 154.2004930973053,
+      "max_range_m": 20.0,
+      "original_accepted": 247,
+      "retained_accepted": 214,
+      "retained_point_fraction": 0.8663967611336032,
+      "original_weak_direction_information_fraction": 0.3502731286631953,
+      "S_min_absolute": 1474.629563246565,
+      "S_max_absolute": 26900.484118316905,
+      "S_min_over_max": 0.054817956314863116,
+      "pose_only_linear_dx_m": -0.07044533233509463,
+      "pose_only_linear_translation_m": 0.07517047548607948
+    },
+    {
+      "scan_id": "1543",
+      "relative_s": 154.2004930973053,
+      "max_range_m": 30.0,
+      "original_accepted": 247,
+      "retained_accepted": 234,
+      "retained_point_fraction": 0.9473684210526315,
+      "original_weak_direction_information_fraction": 0.3590531131095946,
+      "S_min_absolute": 1533.7150512867245,
+      "S_max_absolute": 28019.262278897637,
+      "S_min_over_max": 0.054737881248280516,
+      "pose_only_linear_dx_m": -0.05603125185148098,
+      "pose_only_linear_translation_m": 0.062415513189713424
+    },
+    {
+      "scan_id": "1543",
+      "relative_s": 154.2004930973053,
+      "max_range_m": 40.0,
+      "original_accepted": 247,
+      "retained_accepted": 237,
+      "retained_point_fraction": 0.9595141700404858,
+      "original_weak_direction_information_fraction": 0.3627493780121132,
+      "S_min_absolute": 1538.3650763079218,
+      "S_max_absolute": 28759.986257023753,
+      "S_min_over_max": 0.053489770911563726,
+      "pose_only_linear_dx_m": -0.057825975651985106,
+      "pose_only_linear_translation_m": 0.06184316167784805
+    },
+    {
+      "scan_id": "1543",
+      "relative_s": 154.2004930973053,
+      "max_range_m": 50.0,
+      "original_accepted": 247,
+      "retained_accepted": 237,
+      "retained_point_fraction": 0.9595141700404858,
+      "original_weak_direction_information_fraction": 0.3627493780121132,
+      "S_min_absolute": 1538.3650763079218,
+      "S_max_absolute": 28759.986257023753,
+      "S_min_over_max": 0.053489770911563726,
+      "pose_only_linear_dx_m": -0.057825975651985106,
+      "pose_only_linear_translation_m": 0.06184316167784805
+    },
+    {
+      "scan_id": "1543",
+      "relative_s": 154.2004930973053,
+      "max_range_m": 60.0,
+      "original_accepted": 247,
+      "retained_accepted": 246,
+      "retained_point_fraction": 0.9959514170040485,
+      "original_weak_direction_information_fraction": 0.8582116747471931,
+      "S_min_absolute": 5366.386942987585,
+      "S_max_absolute": 55762.25752190154,
+      "S_min_over_max": 0.09623690254792587,
+      "pose_only_linear_dx_m": -0.3839806832617787,
+      "pose_only_linear_translation_m": 0.38490007063686577
+    },
+    {
+      "scan_id": "1543",
+      "relative_s": 154.2004930973053,
+      "max_range_m": 80.0,
+      "original_accepted": 247,
+      "retained_accepted": 247,
+      "retained_point_fraction": 1.0,
+      "original_weak_direction_information_fraction": 1.0,
+      "S_min_absolute": 6254.565964357534,
+      "S_max_absolute": 55831.220608222546,
+      "S_min_over_max": 0.11202631603286839,
+      "pose_only_linear_dx_m": -0.25146549239696303,
+      "pose_only_linear_translation_m": 0.2575465003781695
+    },
+    {
+      "scan_id": "1543",
+      "relative_s": 154.2004930973053,
+      "max_range_m": null,
+      "original_accepted": 247,
+      "retained_accepted": 247,
+      "retained_point_fraction": 1.0,
+      "original_weak_direction_information_fraction": 1.0,
+      "S_min_absolute": 6254.565964357534,
+      "S_max_absolute": 55831.220608222546,
+      "S_min_over_max": 0.11202631603286839,
+      "pose_only_linear_dx_m": -0.25146549239696303,
+      "pose_only_linear_translation_m": 0.2575465003781695
+    }
+  ],
+  "independent_Gram_recompute_max_relative_error": 7.943504026513217e-13,
+  "numerical_validation": "Monotone counts, correspondence Gram reconstruction, and information-retention bounds passed; SVD cutoff 1e-4 corresponds to eigenvalue cutoff 1e-8 in rotation Gram.",
+  "scan1543_leave_one_out_normal_stability": {
+    "le40m": {
+      "count": 237,
+      "max_leave_one_out_angle_deg_median": 4.982778010069916,
+      "max_leave_one_out_angle_deg_max": 84.46362087928048
+    },
+    "gt40m": {
+      "count": 10,
+      "max_leave_one_out_angle_deg_median": 9.583892482726517,
+      "max_leave_one_out_angle_deg_max": 67.09670898039053
+    }
+  },
+  "far_leave_one_out_details": [
+    {
+      "point_index": "32",
+      "range_m": 59.548539766949425,
+      "max_leave_one_out_normal_angle_deg": 67.09435232830896,
+      "median_leave_one_out_normal_angle_deg": 5.658687475612072
+    },
+    {
+      "point_index": "33",
+      "range_m": 59.54186431338967,
+      "max_leave_one_out_normal_angle_deg": 67.09670898039053,
+      "median_leave_one_out_normal_angle_deg": 5.656373581600265
+    },
+    {
+      "point_index": "57",
+      "range_m": 60.1735078361117,
+      "max_leave_one_out_normal_angle_deg": 14.157377228494886,
+      "median_leave_one_out_normal_angle_deg": 3.1216560408149467
+    },
+    {
+      "point_index": "58",
+      "range_m": 59.57208153032734,
+      "max_leave_one_out_normal_angle_deg": 14.156808449526704,
+      "median_leave_one_out_normal_angle_deg": 3.121122204924001
+    },
+    {
+      "point_index": "125",
+      "range_m": 59.65769229687056,
+      "max_leave_one_out_normal_angle_deg": 12.697684128369161,
+      "median_leave_one_out_normal_angle_deg": 7.555998487998252
+    },
+    {
+      "point_index": "157",
+      "range_m": 59.62582888969206,
+      "max_leave_one_out_normal_angle_deg": 6.469190921339423,
+      "median_leave_one_out_normal_angle_deg": 1.5937936563923356
+    },
+    {
+      "point_index": "158",
+      "range_m": 59.643330870193,
+      "max_leave_one_out_normal_angle_deg": 6.469317007386294,
+      "median_leave_one_out_normal_angle_deg": 1.593557742115305
+    },
+    {
+      "point_index": "190",
+      "range_m": 59.58896096762809,
+      "max_leave_one_out_normal_angle_deg": 6.4700992082207405,
+      "median_leave_one_out_normal_angle_deg": 1.5928299708078413
+    },
+    {
+      "point_index": "191",
+      "range_m": 59.5913424579482,
+      "max_leave_one_out_normal_angle_deg": 6.470100837083873,
+      "median_leave_one_out_normal_angle_deg": 1.5928848511274303
+    },
+    {
+      "point_index": "192",
+      "range_m": 59.59723038039593,
+      "max_leave_one_out_normal_angle_deg": 6.469170668721676,
+      "median_leave_one_out_normal_angle_deg": 1.5937490379013797
+    }
+  ],
+  "limits": [
+    "Filtered dense counts are before a NEW voxelization and do not predict actual remaining matched counts.",
+    "Fixed accepted correspondences and old map; no map evolution or new nearest neighbors.",
+    "SVD residualization cutoff is numerical and not a physical degeneracy threshold.",
+    "Leave-one-out QR on four points is a sensitivity probe, not calibrated normal variance or correspondence truth.",
+    "Chosen caps are exploratory probes, not selected indoor defaults."
+  ]
+}

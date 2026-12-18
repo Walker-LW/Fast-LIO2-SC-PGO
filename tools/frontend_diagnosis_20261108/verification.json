@@ -1,0 +1,14 @@
+{
+  "status": "BUILT_VALIDATED_PREPARED_NOT_RUN",
+  "diagnostic_binary_sha256": "8e0fede3a955035c422eed6cbc89486ccbdfd67228ac3e65c73612e74b5f3991",
+  "original_binary_sha256_unchanged": "607d6fc36c4efeaefbb8d375e23fbe199da8356d014f75fbe8ca802f289773be",
+  "generated_source_sha256": "4a66f0119ba9d26474d6bb42ec1e890bf08651b61eff2e2115bcb6d03336a49e",
+  "reversible_instrumentation_sites": 14,
+  "tests_passed": ["actual isolated C++ build", "analytic corridor and added endpoint", "rotated scene and repeated samples", "translation-rotation coupling Schur complement", "actual C++ CSV logger including all-invalid observation", "synthetic end-to-end analysis and figures", "baseline-tail check with unprocessed input tail", "actual launch expansion and executable lookup", "dynamic dependencies resolved", "shell syntax", "45 frozen inputs", "original executable matches archived checksum"],
+  "experiment": "/home/lw/slam-research/results/diagnosis/corridor01-frontend-diagnosis-20261108-001",
+  "checks": ["checks/synthetic-validation.log", "checks/launch-static.log", "checks/frozen-validation.log"],
+  "formal_algorithm_started": false,
+  "formal_data_replayed": false,
+  "real_trajectory_equivalence": "Pending manual experiment and analysis",
+  "real_degeneracy_result": "Not measured yet"
+}

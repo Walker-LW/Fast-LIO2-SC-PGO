@@ -1,0 +1,905 @@
+{
+  "scope": "Additional rejection on already accepted, fixed recorded correspondences. No rematching, state update or accuracy measurement.",
+  "groups": {
+    "1": {
+      "accepted": 247,
+      "near": 237,
+      "far": 10,
+      "trials": [
+        {
+          "kind": "support_plane_m",
+          "threshold": 0.1,
+          "accepted_near40m": 237,
+          "accepted_far40m": 10,
+          "retained_Gtt_xx_fraction": 1.0
+        },
+        {
+          "kind": "support_plane_m",
+          "threshold": 0.05,
+          "accepted_near40m": 191,
+          "accepted_far40m": 10,
+          "retained_Gtt_xx_fraction": 0.8037683563767315
+        },
+        {
+          "kind": "support_plane_m",
+          "threshold": 0.02,
+          "accepted_near40m": 110,
+          "accepted_far40m": 10,
+          "retained_Gtt_xx_fraction": 0.6850592154104452
+        },
+        {
+          "kind": "support_plane_m",
+          "threshold": 0.01,
+          "accepted_near40m": 52,
+          "accepted_far40m": 3,
+          "retained_Gtt_xx_fraction": 0.30743097493012467
+        },
+        {
+          "kind": "fifth_neighbor_m",
+          "threshold": 2.23606797749979,
+          "accepted_near40m": 237,
+          "accepted_far40m": 10,
+          "retained_Gtt_xx_fraction": 1.0
+        },
+        {
+          "kind": "fifth_neighbor_m",
+          "threshold": 1.5,
+          "accepted_near40m": 214,
+          "accepted_far40m": 3,
+          "retained_Gtt_xx_fraction": 0.5186210652294047
+        },
+        {
+          "kind": "fifth_neighbor_m",
+          "threshold": 1.0,
+          "accepted_near40m": 190,
+          "accepted_far40m": 1,
+          "retained_Gtt_xx_fraction": 0.41306357771625873
+        },
+        {
+          "kind": "fifth_neighbor_m",
+          "threshold": 0.5,
+          "accepted_near40m": 16,
+          "accepted_far40m": 0,
+          "retained_Gtt_xx_fraction": 0.03388152305074742
+        },
+        {
+          "kind": "source_plane_residual_cap_m",
+          "threshold": 1.0,
+          "accepted_near40m": 237,
+          "accepted_far40m": 10,
+          "retained_Gtt_xx_fraction": 1.0
+        },
+        {
+          "kind": "source_plane_residual_cap_m",
+          "threshold": 0.5,
+          "accepted_near40m": 237,
+          "accepted_far40m": 6,
+          "retained_Gtt_xx_fraction": 0.7241371356422949
+        },
+        {
+          "kind": "source_plane_residual_cap_m",
+          "threshold": 0.3,
+          "accepted_near40m": 232,
+          "accepted_far40m": 3,
+          "retained_Gtt_xx_fraction": 0.5201665101613765
+        },
+        {
+          "kind": "source_plane_residual_cap_m",
+          "threshold": 0.2,
+          "accepted_near40m": 220,
+          "accepted_far40m": 2,
+          "retained_Gtt_xx_fraction": 0.5035323715180984
+        },
+        {
+          "kind": "source_plane_residual_cap_m",
+          "threshold": 0.1,
+          "accepted_near40m": 187,
+          "accepted_far40m": 1,
+          "retained_Gtt_xx_fraction": 0.3018237363514763
+        }
+      ]
+    },
+    "4": {
+      "accepted": 249,
+      "near": 239,
+      "far": 10,
+      "trials": [
+        {
+          "kind": "support_plane_m",
+          "threshold": 0.1,
+          "accepted_near40m": 239,
+          "accepted_far40m": 10,
+          "retained_Gtt_xx_fraction": 1.0
+        },
+        {
+          "kind": "support_plane_m",
+          "threshold": 0.05,
+          "accepted_near40m": 189,
+          "accepted_far40m": 10,
+          "retained_Gtt_xx_fraction": 0.7822026753645113
+        },
+        {
+          "kind": "support_plane_m",
+          "threshold": 0.02,
+          "accepted_near40m": 115,
+          "accepted_far40m": 10,
+          "retained_Gtt_xx_fraction": 0.6857950163590116
+        },
+        {
+          "kind": "support_plane_m",
+          "threshold": 0.01,
+          "accepted_near40m": 60,
+          "accepted_far40m": 2,
+          "retained_Gtt_xx_fraction": 0.23780353273790594
+        },
+        {
+          "kind": "fifth_neighbor_m",
+          "threshold": 2.23606797749979,
+          "accepted_near40m": 237,
+          "accepted_far40m": 10,
+          "retained_Gtt_xx_fraction": 0.9998765833329728
+        },
+        {
+          "kind": "fifth_neighbor_m",
+          "threshold": 1.5,
+          "accepted_near40m": 211,
+          "accepted_far40m": 2,
+          "retained_Gtt_xx_fraction": 0.41697941919954795
+        },
+        {
+          "kind": "fifth_neighbor_m",
+          "threshold": 1.0,
+          "accepted_near40m": 184,
+          "accepted_far40m": 1,
+          "retained_Gtt_xx_fraction": 0.40193729992169597
+        },
+        {
+          "kind": "fifth_neighbor_m",
+          "threshold": 0.5,
+          "accepted_near40m": 10,
+          "accepted_far40m": 0,
+          "retained_Gtt_xx_fraction": 0.048320684336950165
+        },
+        {
+          "kind": "source_plane_residual_cap_m",
+          "threshold": 1.0,
+          "accepted_near40m": 239,
+          "accepted_far40m": 10,
+          "retained_Gtt_xx_fraction": 1.0
+        },
+        {
+          "kind": "source_plane_residual_cap_m",
+          "threshold": 0.5,
+          "accepted_near40m": 238,
+          "accepted_far40m": 10,
+          "retained_Gtt_xx_fraction": 0.9999797902948313
+        },
+        {
+          "kind": "source_plane_residual_cap_m",
+          "threshold": 0.3,
+          "accepted_near40m": 234,
+          "accepted_far40m": 8,
+          "retained_Gtt_xx_fraction": 0.8660583896832282
+        },
+        {
+          "kind": "source_plane_residual_cap_m",
+          "threshold": 0.2,
+          "accepted_near40m": 222,
+          "accepted_far40m": 6,
+          "retained_Gtt_xx_fraction": 0.6656550717778289
+        },
+        {
+          "kind": "source_plane_residual_cap_m",
+          "threshold": 0.1,
+          "accepted_near40m": 180,
+          "accepted_far40m": 2,
+          "retained_Gtt_xx_fraction": 0.3699411990249578
+        }
+      ]
+    }
+  },
+  "plane_consensus": {
+    "1_0.1": {
+      "threshold_m": 0.1,
+      "near40m": {
+        "count": 237,
+        "all_five_can_be_inliers": 216,
+        "full_consensus_angle_max_deg_median": 6.270169633699442,
+        "full_consensus_angle_max_deg_max": 64.65478404811503
+      },
+      "far40m": {
+        "count": 10,
+        "all_five_can_be_inliers": 10,
+        "full_consensus_angle_max_deg_median": 30.46811520562142,
+        "full_consensus_angle_max_deg_max": 35.38581793067201
+      },
+      "far_entries": [
+        {
+          "index": "32",
+          "range_m": 59.548539766949425,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 6,
+          "max_normal_angle_from_original_deg_among_full_consensus": 13.85595738635831
+        },
+        {
+          "index": "33",
+          "range_m": 59.54186431338967,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 6,
+          "max_normal_angle_from_original_deg_among_full_consensus": 13.858354834788296
+        },
+        {
+          "index": "57",
+          "range_m": 60.1735078361117,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 10,
+          "max_normal_angle_from_original_deg_among_full_consensus": 20.470885514947426
+        },
+        {
+          "index": "58",
+          "range_m": 59.57208153032734,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 10,
+          "max_normal_angle_from_original_deg_among_full_consensus": 20.470314826722802
+        },
+        {
+          "index": "125",
+          "range_m": 59.65769229687056,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 10,
+          "max_normal_angle_from_original_deg_among_full_consensus": 25.55133469163615
+        },
+        {
+          "index": "157",
+          "range_m": 59.62582888969206,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 10,
+          "max_normal_angle_from_original_deg_among_full_consensus": 35.385812490317086
+        },
+        {
+          "index": "158",
+          "range_m": 59.643330870193,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 10,
+          "max_normal_angle_from_original_deg_among_full_consensus": 35.38566111724515
+        },
+        {
+          "index": "190",
+          "range_m": 59.58896096762809,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 10,
+          "max_normal_angle_from_original_deg_among_full_consensus": 35.38489571960669
+        },
+        {
+          "index": "191",
+          "range_m": 59.5913424579482,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 10,
+          "max_normal_angle_from_original_deg_among_full_consensus": 35.38490706117776
+        },
+        {
+          "index": "192",
+          "range_m": 59.59723038039593,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 10,
+          "max_normal_angle_from_original_deg_among_full_consensus": 35.38581793067201
+        }
+      ]
+    },
+    "1_0.05": {
+      "threshold_m": 0.05,
+      "near40m": {
+        "count": 237,
+        "all_five_can_be_inliers": 166,
+        "full_consensus_angle_max_deg_median": 3.3319669124128675,
+        "full_consensus_angle_max_deg_max": 64.65478404811503
+      },
+      "far40m": {
+        "count": 10,
+        "all_five_can_be_inliers": 10,
+        "full_consensus_angle_max_deg_median": 20.618021685457876,
+        "full_consensus_angle_max_deg_max": 22.339691608388915
+      },
+      "far_entries": [
+        {
+          "index": "32",
+          "range_m": 59.548539766949425,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 3,
+          "max_normal_angle_from_original_deg_among_full_consensus": 4.658458167131248
+        },
+        {
+          "index": "33",
+          "range_m": 59.54186431338967,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 3,
+          "max_normal_angle_from_original_deg_among_full_consensus": 4.6608638354984295
+        },
+        {
+          "index": "57",
+          "range_m": 60.1735078361117,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 10,
+          "max_normal_angle_from_original_deg_among_full_consensus": 20.470885514947426
+        },
+        {
+          "index": "58",
+          "range_m": 59.57208153032734,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 10,
+          "max_normal_angle_from_original_deg_among_full_consensus": 20.470314826722802
+        },
+        {
+          "index": "125",
+          "range_m": 59.65769229687056,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 9,
+          "max_normal_angle_from_original_deg_among_full_consensus": 22.339691608388915
+        },
+        {
+          "index": "157",
+          "range_m": 59.62582888969206,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 9,
+          "max_normal_angle_from_original_deg_among_full_consensus": 20.618936557427435
+        },
+        {
+          "index": "158",
+          "range_m": 59.643330870193,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 9,
+          "max_normal_angle_from_original_deg_among_full_consensus": 20.618781827003616
+        },
+        {
+          "index": "190",
+          "range_m": 59.58896096762809,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 9,
+          "max_normal_angle_from_original_deg_among_full_consensus": 20.618015222616574
+        },
+        {
+          "index": "191",
+          "range_m": 59.5913424579482,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 9,
+          "max_normal_angle_from_original_deg_among_full_consensus": 20.618028148299178
+        },
+        {
+          "index": "192",
+          "range_m": 59.59723038039593,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 9,
+          "max_normal_angle_from_original_deg_among_full_consensus": 20.618940200942088
+        }
+      ]
+    },
+    "1_0.02": {
+      "threshold_m": 0.02,
+      "near40m": {
+        "count": 237,
+        "all_five_can_be_inliers": 73,
+        "full_consensus_angle_max_deg_median": 1.2269016924092984,
+        "full_consensus_angle_max_deg_max": 64.65478404811503
+      },
+      "far40m": {
+        "count": 10,
+        "all_five_can_be_inliers": 8,
+        "full_consensus_angle_max_deg_median": 11.266314541922593,
+        "full_consensus_angle_max_deg_max": 11.267233935647914
+      },
+      "far_entries": [
+        {
+          "index": "32",
+          "range_m": 59.548539766949425,
+          "best_consensus": 4,
+          "full_consensus_hypotheses": 0,
+          "max_normal_angle_from_original_deg_among_full_consensus": null
+        },
+        {
+          "index": "33",
+          "range_m": 59.54186431338967,
+          "best_consensus": 4,
+          "full_consensus_hypotheses": 0,
+          "max_normal_angle_from_original_deg_among_full_consensus": null
+        },
+        {
+          "index": "57",
+          "range_m": 60.1735078361117,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 9,
+          "max_normal_angle_from_original_deg_among_full_consensus": 10.408219101006154
+        },
+        {
+          "index": "58",
+          "range_m": 59.57208153032734,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 9,
+          "max_normal_angle_from_original_deg_among_full_consensus": 10.407653984452141
+        },
+        {
+          "index": "125",
+          "range_m": 59.65769229687056,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 6,
+          "max_normal_angle_from_original_deg_among_full_consensus": 10.909550343950023
+        },
+        {
+          "index": "157",
+          "range_m": 59.62582888969206,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 5,
+          "max_normal_angle_from_original_deg_among_full_consensus": 11.267233710484154
+        },
+        {
+          "index": "158",
+          "range_m": 59.643330870193,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 5,
+          "max_normal_angle_from_original_deg_among_full_consensus": 11.267073097134636
+        },
+        {
+          "index": "190",
+          "range_m": 59.58896096762809,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 5,
+          "max_normal_angle_from_original_deg_among_full_consensus": 11.266306597355731
+        },
+        {
+          "index": "191",
+          "range_m": 59.5913424579482,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 5,
+          "max_normal_angle_from_original_deg_among_full_consensus": 11.266322486489457
+        },
+        {
+          "index": "192",
+          "range_m": 59.59723038039593,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 5,
+          "max_normal_angle_from_original_deg_among_full_consensus": 11.267233935647914
+        }
+      ]
+    },
+    "1_0.01": {
+      "threshold_m": 0.01,
+      "near40m": {
+        "count": 237,
+        "all_five_can_be_inliers": 34,
+        "full_consensus_angle_max_deg_median": 0.7346522634715849,
+        "full_consensus_angle_max_deg_max": 64.65478404811503
+      },
+      "far40m": {
+        "count": 10,
+        "all_five_can_be_inliers": 2,
+        "full_consensus_angle_max_deg_median": 10.407936542729146,
+        "full_consensus_angle_max_deg_max": 10.408219101006154
+      },
+      "far_entries": [
+        {
+          "index": "32",
+          "range_m": 59.548539766949425,
+          "best_consensus": 4,
+          "full_consensus_hypotheses": 0,
+          "max_normal_angle_from_original_deg_among_full_consensus": null
+        },
+        {
+          "index": "33",
+          "range_m": 59.54186431338967,
+          "best_consensus": 4,
+          "full_consensus_hypotheses": 0,
+          "max_normal_angle_from_original_deg_among_full_consensus": null
+        },
+        {
+          "index": "57",
+          "range_m": 60.1735078361117,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 8,
+          "max_normal_angle_from_original_deg_among_full_consensus": 10.408219101006154
+        },
+        {
+          "index": "58",
+          "range_m": 59.57208153032734,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 8,
+          "max_normal_angle_from_original_deg_among_full_consensus": 10.407653984452141
+        },
+        {
+          "index": "125",
+          "range_m": 59.65769229687056,
+          "best_consensus": 4,
+          "full_consensus_hypotheses": 0,
+          "max_normal_angle_from_original_deg_among_full_consensus": null
+        },
+        {
+          "index": "157",
+          "range_m": 59.62582888969206,
+          "best_consensus": 4,
+          "full_consensus_hypotheses": 0,
+          "max_normal_angle_from_original_deg_among_full_consensus": null
+        },
+        {
+          "index": "158",
+          "range_m": 59.643330870193,
+          "best_consensus": 4,
+          "full_consensus_hypotheses": 0,
+          "max_normal_angle_from_original_deg_among_full_consensus": null
+        },
+        {
+          "index": "190",
+          "range_m": 59.58896096762809,
+          "best_consensus": 4,
+          "full_consensus_hypotheses": 0,
+          "max_normal_angle_from_original_deg_among_full_consensus": null
+        },
+        {
+          "index": "191",
+          "range_m": 59.5913424579482,
+          "best_consensus": 4,
+          "full_consensus_hypotheses": 0,
+          "max_normal_angle_from_original_deg_among_full_consensus": null
+        },
+        {
+          "index": "192",
+          "range_m": 59.59723038039593,
+          "best_consensus": 4,
+          "full_consensus_hypotheses": 0,
+          "max_normal_angle_from_original_deg_among_full_consensus": null
+        }
+      ]
+    },
+    "4_0.1": {
+      "threshold_m": 0.1,
+      "near40m": {
+        "count": 239,
+        "all_five_can_be_inliers": 217,
+        "full_consensus_angle_max_deg_median": 6.130345846821128,
+        "full_consensus_angle_max_deg_max": 64.65507665188657
+      },
+      "far40m": {
+        "count": 10,
+        "all_five_can_be_inliers": 10,
+        "full_consensus_angle_max_deg_median": 35.383179823704666,
+        "full_consensus_angle_max_deg_max": 35.38581793067201
+      },
+      "far_entries": [
+        {
+          "index": "32",
+          "range_m": 59.548539766949425,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 6,
+          "max_normal_angle_from_original_deg_among_full_consensus": 13.858354834788296
+        },
+        {
+          "index": "33",
+          "range_m": 59.54186431338967,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 6,
+          "max_normal_angle_from_original_deg_among_full_consensus": 13.859131104059285
+        },
+        {
+          "index": "58",
+          "range_m": 59.57208153032734,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 10,
+          "max_normal_angle_from_original_deg_among_full_consensus": 25.551337707706125
+        },
+        {
+          "index": "59",
+          "range_m": 59.56778756923122,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 10,
+          "max_normal_angle_from_original_deg_among_full_consensus": 20.470314826722802
+        },
+        {
+          "index": "125",
+          "range_m": 59.65769229687056,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 10,
+          "max_normal_angle_from_original_deg_among_full_consensus": 35.38354206816506
+        },
+        {
+          "index": "157",
+          "range_m": 59.62582888969206,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 10,
+          "max_normal_angle_from_original_deg_among_full_consensus": 35.38581793067201
+        },
+        {
+          "index": "158",
+          "range_m": 59.643330870193,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 10,
+          "max_normal_angle_from_original_deg_among_full_consensus": 35.385812490317086
+        },
+        {
+          "index": "190",
+          "range_m": 59.58896096762809,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 10,
+          "max_normal_angle_from_original_deg_among_full_consensus": 35.382817579244275
+        },
+        {
+          "index": "191",
+          "range_m": 59.5913424579482,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 10,
+          "max_normal_angle_from_original_deg_among_full_consensus": 35.38489571960669
+        },
+        {
+          "index": "192",
+          "range_m": 59.59723038039593,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 10,
+          "max_normal_angle_from_original_deg_among_full_consensus": 35.38490706117776
+        }
+      ]
+    },
+    "4_0.05": {
+      "threshold_m": 0.05,
+      "near40m": {
+        "count": 239,
+        "all_five_can_be_inliers": 159,
+        "full_consensus_angle_max_deg_median": 3.785936236057985,
+        "full_consensus_angle_max_deg_max": 64.65507665188657
+      },
+      "far40m": {
+        "count": 10,
+        "all_five_can_be_inliers": 10,
+        "full_consensus_angle_max_deg_median": 20.617334912208342,
+        "full_consensus_angle_max_deg_max": 22.33969176051883
+      },
+      "far_entries": [
+        {
+          "index": "32",
+          "range_m": 59.548539766949425,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 3,
+          "max_normal_angle_from_original_deg_among_full_consensus": 4.6608638354984295
+        },
+        {
+          "index": "33",
+          "range_m": 59.54186431338967,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 3,
+          "max_normal_angle_from_original_deg_among_full_consensus": 4.661611856934883
+        },
+        {
+          "index": "58",
+          "range_m": 59.57208153032734,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 9,
+          "max_normal_angle_from_original_deg_among_full_consensus": 22.33969176051883
+        },
+        {
+          "index": "59",
+          "range_m": 59.56778756923122,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 10,
+          "max_normal_angle_from_original_deg_among_full_consensus": 20.470314826722802
+        },
+        {
+          "index": "125",
+          "range_m": 59.65769229687056,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 9,
+          "max_normal_angle_from_original_deg_among_full_consensus": 20.61665460180011
+        },
+        {
+          "index": "157",
+          "range_m": 59.62582888969206,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 9,
+          "max_normal_angle_from_original_deg_among_full_consensus": 20.618940200942088
+        },
+        {
+          "index": "158",
+          "range_m": 59.643330870193,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 9,
+          "max_normal_angle_from_original_deg_among_full_consensus": 20.618936557427435
+        },
+        {
+          "index": "190",
+          "range_m": 59.58896096762809,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 9,
+          "max_normal_angle_from_original_deg_among_full_consensus": 20.615927609159495
+        },
+        {
+          "index": "191",
+          "range_m": 59.5913424579482,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 9,
+          "max_normal_angle_from_original_deg_among_full_consensus": 20.618015222616574
+        },
+        {
+          "index": "192",
+          "range_m": 59.59723038039593,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 9,
+          "max_normal_angle_from_original_deg_among_full_consensus": 20.618028148299178
+        }
+      ]
+    },
+    "4_0.02": {
+      "threshold_m": 0.02,
+      "near40m": {
+        "count": 239,
+        "all_five_can_be_inliers": 77,
+        "full_consensus_angle_max_deg_median": 1.488877913091285,
+        "full_consensus_angle_max_deg_max": 64.65507665188657
+      },
+      "far40m": {
+        "count": 10,
+        "all_five_can_be_inliers": 8,
+        "full_consensus_angle_max_deg_median": 11.265621802489626,
+        "full_consensus_angle_max_deg_max": 11.267233935647914
+      },
+      "far_entries": [
+        {
+          "index": "32",
+          "range_m": 59.548539766949425,
+          "best_consensus": 4,
+          "full_consensus_hypotheses": 0,
+          "max_normal_angle_from_original_deg_among_full_consensus": null
+        },
+        {
+          "index": "33",
+          "range_m": 59.54186431338967,
+          "best_consensus": 4,
+          "full_consensus_hypotheses": 0,
+          "max_normal_angle_from_original_deg_among_full_consensus": null
+        },
+        {
+          "index": "58",
+          "range_m": 59.57208153032734,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 6,
+          "max_normal_angle_from_original_deg_among_full_consensus": 10.909555561312551
+        },
+        {
+          "index": "59",
+          "range_m": 59.56778756923122,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 9,
+          "max_normal_angle_from_original_deg_among_full_consensus": 10.407653984452141
+        },
+        {
+          "index": "125",
+          "range_m": 59.65769229687056,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 5,
+          "max_normal_angle_from_original_deg_among_full_consensus": 11.264937007623521
+        },
+        {
+          "index": "157",
+          "range_m": 59.62582888969206,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 5,
+          "max_normal_angle_from_original_deg_among_full_consensus": 11.267233935647914
+        },
+        {
+          "index": "158",
+          "range_m": 59.643330870193,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 5,
+          "max_normal_angle_from_original_deg_among_full_consensus": 11.267233710484154
+        },
+        {
+          "index": "190",
+          "range_m": 59.58896096762809,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 5,
+          "max_normal_angle_from_original_deg_among_full_consensus": 11.264207536124074
+        },
+        {
+          "index": "191",
+          "range_m": 59.5913424579482,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 5,
+          "max_normal_angle_from_original_deg_among_full_consensus": 11.266306597355731
+        },
+        {
+          "index": "192",
+          "range_m": 59.59723038039593,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 5,
+          "max_normal_angle_from_original_deg_among_full_consensus": 11.266322486489457
+        }
+      ]
+    },
+    "4_0.01": {
+      "threshold_m": 0.01,
+      "near40m": {
+        "count": 239,
+        "all_five_can_be_inliers": 34,
+        "full_consensus_angle_max_deg_median": 0.6215925862965357,
+        "full_consensus_angle_max_deg_max": 64.65507665188657
+      },
+      "far40m": {
+        "count": 10,
+        "all_five_can_be_inliers": 1,
+        "full_consensus_angle_max_deg_median": 10.407653984452141,
+        "full_consensus_angle_max_deg_max": 10.407653984452141
+      },
+      "far_entries": [
+        {
+          "index": "32",
+          "range_m": 59.548539766949425,
+          "best_consensus": 4,
+          "full_consensus_hypotheses": 0,
+          "max_normal_angle_from_original_deg_among_full_consensus": null
+        },
+        {
+          "index": "33",
+          "range_m": 59.54186431338967,
+          "best_consensus": 4,
+          "full_consensus_hypotheses": 0,
+          "max_normal_angle_from_original_deg_among_full_consensus": null
+        },
+        {
+          "index": "58",
+          "range_m": 59.57208153032734,
+          "best_consensus": 4,
+          "full_consensus_hypotheses": 0,
+          "max_normal_angle_from_original_deg_among_full_consensus": null
+        },
+        {
+          "index": "59",
+          "range_m": 59.56778756923122,
+          "best_consensus": 5,
+          "full_consensus_hypotheses": 8,
+          "max_normal_angle_from_original_deg_among_full_consensus": 10.407653984452141
+        },
+        {
+          "index": "125",
+          "range_m": 59.65769229687056,
+          "best_consensus": 4,
+          "full_consensus_hypotheses": 0,
+          "max_normal_angle_from_original_deg_among_full_consensus": null
+        },
+        {
+          "index": "157",
+          "range_m": 59.62582888969206,
+          "best_consensus": 4,
+          "full_consensus_hypotheses": 0,
+          "max_normal_angle_from_original_deg_among_full_consensus": null
+        },
+        {
+          "index": "158",
+          "range_m": 59.643330870193,
+          "best_consensus": 4,
+          "full_consensus_hypotheses": 0,
+          "max_normal_angle_from_original_deg_among_full_consensus": null
+        },
+        {
+          "index": "190",
+          "range_m": 59.58896096762809,
+          "best_consensus": 4,
+          "full_consensus_hypotheses": 0,
+          "max_normal_angle_from_original_deg_among_full_consensus": null
+        },
+        {
+          "index": "191",
+          "range_m": 59.5913424579482,
+          "best_consensus": 4,
+          "full_consensus_hypotheses": 0,
+          "max_normal_angle_from_original_deg_among_full_consensus": null
+        },
+        {
+          "index": "192",
+          "range_m": 59.59723038039593,
+          "best_consensus": 4,
+          "full_consensus_hypotheses": 0,
+          "max_normal_angle_from_original_deg_among_full_consensus": null
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Thresholds are exploratory diagnostic probes, not proposed production values.",
+    "Only recorded accepted correspondences evaluated; new matching and filter behavior may change.",
+    "Exhaustive three-point hypotheses on the five recorded neighbors, not a PCL RANSAC execution.",
+    "Near-collinear minimal triplets rejected by relative sine tolerance 1e-6; no claim that hypotheses identify correct planes."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-16",
+  "purpose": "Root-cause diagnosis of residual +5.88 deg yaw error (~5.4 m horizontal drift) after extrinsic_est_en=true",
+  "three_imu_gravity_aligned_yaw_deg": {
+    "window": "KF15..KF243 (246.90s), static first 8s gravity axis & gyro bias subtracted",
+    "/livox/avia/imu": {"acc_norm": 9.7401, "T1": -83.40, "T2": -73.32, "T3": -76.39, "T4": -44.72, "total_corr": -347.06},
+    "/livox/mid360/imu": {"acc_norm": 0.9976, "T1": -82.89, "T2": -72.26, "T3": -76.33, "T4": -44.94, "total_corr": -343.10},
+    "/camera/imu": {"acc_norm": 9.7437, "T1": -82.39, "T2": -71.88, "T3": -76.23, "T4": -44.41, "total_corr": -337.86}
+  },
+  "turn_wall_pull_windows_extrinsic_on": {
+    "turn2_118.0_118.6s": {"duration_s": 0.7, "frames": 7, "sum_obs_dz_deg": 2.12, "bg_z_drop_deg_s": [0.1053, 0.0251], "min_accepted": 378},
+    "turn3_176.0_177.0s": {"duration_s": 1.1, "frames": 11, "sum_obs_dz_deg": 2.85, "peak_scan_1763_obs_dz_deg": 0.738, "bg_z_drop_deg_s": [0.1101, 0.0001], "min_accepted": 162},
+    "turn3_post_wall_177.1_177.4s": {"imu_wz_per_frame_deg": -3.05, "accepted_range": [943, 1315], "sum_obs_dz_deg": 0.06}
+  },
+  "obs_dz_regression_t_15_270s": {
+    "vs_imu_wz": {"r": -0.2218, "slope": -0.01365},
+    "vs_imu_dwz": {"r": 0.3139, "slope": 0.07429, "equiv_lag_ms": 7.43}
+  },
+  "avia_static_8s_imu_noise": {
+    "samples": 1632,
+    "gyro_std_rad_s": [0.004711, 0.005533, 0.006927],
+    "gyro_var_rad2_s2": [2.219e-05, 3.062e-05, 4.799e-05],
+    "acc_std_m_s2": [0.1580, 0.1099, 0.2563],
+    "acc_var_m2_s4": [0.02497, 0.01207, 0.06568],
+    "yaml_gyr_cov": 0.1,
+    "yaml_b_gyr_cov": 0.0001,
+    "yaml_vs_measured_gyr_var_ratio": 2083.9
+  },
+  "time_sync_en_source_check": "laserMapping.cpp:319 only triggers when |last_timestamp_lidar - last_timestamp_imu| > 1.0 s; Corridor02 diff is ~0.003 s so time_sync_en=true is a no-op."
+}

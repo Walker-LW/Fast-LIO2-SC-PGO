@@ -1,0 +1,600 @@
+{
+  "meaning": "Recorded nearest-neighbor support geometry, not independent correspondence correctness",
+  "summary": {
+    "1_le40m": {
+      "count": 237,
+      "range_m_median": 8.475904233827617,
+      "abs_residual_m_median": 0.041866302490234375,
+      "support_second_std_m_median": 0.21196963834885665,
+      "second_over_largest_spread_median": 0.30141311897595807,
+      "rms_plane_m_median": 0.013808905879308627
+    },
+    "1_gt40m": {
+      "count": 10,
+      "range_m_median": 59.594286419172064,
+      "abs_residual_m_median": 0.46892833709716797,
+      "support_second_std_m_median": 0.04134737807523149,
+      "second_over_largest_spread_median": 0.003593086346968079,
+      "rms_plane_m_median": 0.005415159391424313
+    },
+    "4_le40m": {
+      "count": 239,
+      "range_m_median": 8.782719210008697,
+      "abs_residual_m_median": 0.04572868347167969,
+      "support_second_std_m_median": 0.2119696383488566,
+      "second_over_largest_spread_median": 0.27898388957573916,
+      "rms_plane_m_median": 0.013528069880130156
+    },
+    "4_gt40m": {
+      "count": 10,
+      "range_m_median": 59.59015171278814,
+      "abs_residual_m_median": 0.17973804473876953,
+      "support_second_std_m_median": 0.04134737807523149,
+      "second_over_largest_spread_median": 0.003593086346968079,
+      "rms_plane_m_median": 0.005415101627900378
+    }
+  },
+  "fixed_correspondence_pose_only_LS": {
+    "1": {
+      "all": {
+        "points": 247,
+        "translation_xyz_m": [
+          -0.2514654923969978,
+          -0.05541797353761144,
+          -0.004914692216133214
+        ],
+        "rotation_local_rad": [
+          0.03605601415116831,
+          0.016940662160467874,
+          -0.005535272800917049
+        ]
+      },
+      "le40m": {
+        "points": 237,
+        "translation_xyz_m": [
+          -0.05782597565198294,
+          -0.019267574087269056,
+          0.01046392732200471
+        ],
+        "rotation_local_rad": [
+          0.025995985116752465,
+          0.010357194905499644,
+          0.0017580236450940867
+        ]
+      },
+      "far_unique_five_point_neighborhoods": 4
+    },
+    "4": {
+      "all": {
+        "points": 249,
+        "translation_xyz_m": [
+          -0.16296218351189637,
+          0.008845312491896015,
+          -0.002347527520879008
+        ],
+        "rotation_local_rad": [
+          0.003443942481778735,
+          0.001351819261184847,
+          0.0005735262267609282
+        ]
+      },
+      "le40m": {
+        "points": 239,
+        "translation_xyz_m": [
+          0.07556418353667142,
+          0.02467046942130068,
+          0.01165106324175676
+        ],
+        "rotation_local_rad": [
+          -0.004279393013376058,
+          -0.003231252229773029,
+          0.006077189599779716
+        ]
+      },
+      "far_unique_five_point_neighborhoods": 4
+    }
+  },
+  "LS_limit": "Sensitivity calculation only: no IMU prior, no full-state covariance, no rematching, not an applied ESIKF update or tested production range rule",
+  "far_points": [
+    {
+      "call": 1,
+      "source_index": 32,
+      "range_m": 59.548539766949425,
+      "residual_m": 0.02822113037109375,
+      "nx": 0.05970007926225662,
+      "source_world_xyz": [
+        2.878190040588379,
+        32.85035705566406,
+        -1.8095903396606445
+      ],
+      "support_center_world_xyz": [
+        2.846001148223877,
+        32.8532600402832,
+        -1.6022136926651
+      ],
+      "support_pca_std_m": [
+        0.010985751413431215,
+        0.0733267300940969,
+        0.566442800687038
+      ],
+      "second_over_largest_spread": 0.016757626808351092,
+      "rms_distance_to_fitted_plane_m": 0.010987702267847283,
+      "pca_min_normal_abs_dot_fitted": 0.9999960666723124
+    },
+    {
+      "call": 1,
+      "source_index": 33,
+      "range_m": 59.54186431338967,
+      "residual_m": 0.22558975219726562,
+      "nx": 0.05965929105877876,
+      "source_world_xyz": [
+        2.848961591720581,
+        32.620635986328125,
+        -1.5552273988723755
+      ],
+      "support_center_world_xyz": [
+        2.846001148223877,
+        32.8532600402832,
+        -1.6022136926651
+      ],
+      "support_pca_std_m": [
+        0.010985751413431215,
+        0.0733267300940969,
+        0.566442800687038
+      ],
+      "second_over_largest_spread": 0.016757626808351092,
+      "rms_distance_to_fitted_plane_m": 0.010987750868199718,
+      "pca_min_normal_abs_dot_fitted": 0.9999959254108995
+    },
+    {
+      "call": 1,
+      "source_index": 57,
+      "range_m": 60.1735078361117,
+      "residual_m": -0.5218734741210938,
+      "nx": 0.9807507991790771,
+      "source_world_xyz": [
+        2.1906094551086426,
+        32.48721694946289,
+        -1.3068621158599854
+      ],
+      "support_center_world_xyz": [
+        2.7863759994506836,
+        32.817376708984376,
+        -1.1695041477680206
+      ],
+      "support_pca_std_m": [
+        0.001173584331891854,
+        0.024742627669389942,
+        0.6841199040436717
+      ],
+      "second_over_largest_spread": 0.0013080585607395559,
+      "rms_distance_to_fitted_plane_m": 0.002438542119456862,
+      "pca_min_normal_abs_dot_fitted": 0.9962528920962299
+    },
+    {
+      "call": 1,
+      "source_index": 58,
+      "range_m": 59.57208153032734,
+      "residual_m": 0.1878657341003418,
+      "nx": 0.98075270652771,
+      "source_world_xyz": [
+        2.618337869644165,
+        31.01561737060547,
+        -1.0428999662399292
+      ],
+      "support_center_world_xyz": [
+        2.7863759994506836,
+        32.817376708984376,
+        -1.1695041477680206
+      ],
+      "support_pca_std_m": [
+        0.001173584331891854,
+        0.024742627669389942,
+        0.6841199040436717
+      ],
+      "second_over_largest_spread": 0.0013080585607395559,
+      "rms_distance_to_fitted_plane_m": 0.002438323564577217,
+      "pca_min_normal_abs_dot_fitted": 0.9962537229269578
+    },
+    {
+      "call": 1,
+      "source_index": 125,
+      "range_m": 59.65769229687056,
+      "residual_m": 0.4568901062011719,
+      "nx": 0.9103921055793762,
+      "source_world_xyz": [
+        2.5491769313812256,
+        31.182838439941406,
+        -0.7738951444625854
+      ],
+      "support_center_world_xyz": [
+        2.7795941829681396,
+        32.79429931640625,
+        -0.7056553959846497
+      ],
+      "support_pca_std_m": [
+        0.004317006851115664,
+        0.028876736601679297,
+        0.7413325428511579
+      ],
+      "second_over_largest_spread": 0.0015172952308169028,
+      "rms_distance_to_fitted_plane_m": 0.004944540187995443,
+      "pca_min_normal_abs_dot_fitted": 0.9964290426921951
+    },
+    {
+      "call": 1,
+      "source_index": 157,
+      "range_m": 59.62582888969206,
+      "residual_m": 0.5675773620605469,
+      "nx": 0.7933099269866943,
+      "source_world_xyz": [
+        2.6396002769470215,
+        31.673728942871094,
+        -0.10512661933898926
+      ],
+      "support_center_world_xyz": [
+        2.787039852142334,
+        32.79737091064453,
+        -0.23679885864257813
+      ],
+      "support_pca_std_m": [
+        0.005298733425861913,
+        0.04134737807523206,
+        0.6897856388111253
+      ],
+      "second_over_largest_spread": 0.0035930863469681774,
+      "rms_distance_to_fitted_plane_m": 0.005415237909707272,
+      "pca_min_normal_abs_dot_fitted": 0.9996287473568732
+    },
+    {
+      "call": 1,
+      "source_index": 158,
+      "range_m": 59.643330870193,
+      "residual_m": 0.6279773712158203,
+      "nx": 0.7933115363121033,
+      "source_world_xyz": [
+        2.6037425994873047,
+        31.527042388916016,
+        -0.2362716943025589
+      ],
+      "support_center_world_xyz": [
+        2.787039852142334,
+        32.79737091064453,
+        -0.23679885864257813
+      ],
+      "support_pca_std_m": [
+        0.005298733425861913,
+        0.04134737807523206,
+        0.6897856388111253
+      ],
+      "second_over_largest_spread": 0.0035930863469681774,
+      "rms_distance_to_fitted_plane_m": 0.00541521657230324,
+      "pca_min_normal_abs_dot_fitted": 0.9996288603986431
+    },
+    {
+      "call": 1,
+      "source_index": 190,
+      "range_m": 59.58896096762809,
+      "residual_m": 0.3824653625488281,
+      "nx": 0.7933197021484375,
+      "source_world_xyz": [
+        2.739868402481079,
+        32.11213302612305,
+        0.5478002429008484
+      ],
+      "support_center_world_xyz": [
+        2.787039852142334,
+        32.79737091064453,
+        -0.23679885864257813
+      ],
+      "support_pca_std_m": [
+        0.005298733425861913,
+        0.04134737807523206,
+        0.6897856388111253
+      ],
+      "second_over_largest_spread": 0.0035930863469681774,
+      "rms_distance_to_fitted_plane_m": 0.005415101045255368,
+      "pca_min_normal_abs_dot_fitted": 0.9996292057776537
+    },
+    {
+      "call": 1,
+      "source_index": 191,
+      "range_m": 59.5913424579482,
+      "residual_m": 0.48096656799316406,
+      "nx": 0.793319582939148,
+      "source_world_xyz": [
+        2.7072205543518066,
+        31.906312942504883,
+        0.2874755561351776
+      ],
+      "support_center_world_xyz": [
+        2.787039852142334,
+        32.79737091064453,
+        -0.23679885864257813
+      ],
+      "support_pca_std_m": [
+        0.005298733425857095,
+        0.04134737807523093,
+        0.6897856388111253
+      ],
+      "second_over_largest_spread": 0.003593086346967981,
+      "rms_distance_to_fitted_plane_m": 0.0054151022105453864,
+      "pca_min_normal_abs_dot_fitted": 0.9996291792458749
+    },
+    {
+      "call": 1,
+      "source_index": 192,
+      "range_m": 59.59723038039593,
+      "residual_m": 0.7473964691162109,
+      "nx": 0.7933098673820496,
+      "source_world_xyz": [
+        2.637037754058838,
+        31.3765926361084,
+        0.16991576552391052
+      ],
+      "support_center_world_xyz": [
+        2.787039852142334,
+        32.79737091064453,
+        -0.23679885864257813
+      ],
+      "support_pca_std_m": [
+        0.005298733425857095,
+        0.04134737807523093,
+        0.6897856388111253
+      ],
+      "second_over_largest_spread": 0.003593086346967981,
+      "rms_distance_to_fitted_plane_m": 0.005415238956192338,
+      "pca_min_normal_abs_dot_fitted": 0.999628769090744
+    },
+    {
+      "call": 4,
+      "source_index": 32,
+      "range_m": 59.548539766949425,
+      "residual_m": -0.16639328002929688,
+      "nx": 0.05965929105877876,
+      "source_world_xyz": [
+        2.5516209602355957,
+        33.00190734863281,
+        -1.589779019355774
+      ],
+      "support_center_world_xyz": [
+        2.846001148223877,
+        32.8532600402832,
+        -1.6022136926651
+      ],
+      "support_pca_std_m": [
+        0.010985751413431215,
+        0.0733267300940969,
+        0.566442800687038
+      ],
+      "second_over_largest_spread": 0.016757626808351092,
+      "rms_distance_to_fitted_plane_m": 0.010987750868199718,
+      "pca_min_normal_abs_dot_fitted": 0.9999959254108995
+    },
+    {
+      "call": 4,
+      "source_index": 33,
+      "range_m": 59.54186431338967,
+      "residual_m": 0.02242279052734375,
+      "nx": 0.05964537337422371,
+      "source_world_xyz": [
+        2.5237526893615723,
+        32.78008270263672,
+        -1.3283518552780151
+      ],
+      "support_center_world_xyz": [
+        2.846001148223877,
+        32.8532600402832,
+        -1.6022136926651
+      ],
+      "support_pca_std_m": [
+        0.010985751413431215,
+        0.07332673009409693,
+        0.566442800687038
+      ],
+      "second_over_largest_spread": 0.016757626808351106,
+      "rms_distance_to_fitted_plane_m": 0.010987773015517573,
+      "pca_min_normal_abs_dot_fitted": 0.9999959270146639
+    },
+    {
+      "call": 4,
+      "source_index": 58,
+      "range_m": 59.57208153032734,
+      "residual_m": 0.21912670135498047,
+      "nx": 0.9103921055793762,
+      "source_world_xyz": [
+        2.2922067642211914,
+        31.192092895507812,
+        -0.765831708908081
+      ],
+      "support_center_world_xyz": [
+        2.7795941829681396,
+        32.79429931640625,
+        -0.7056553959846497
+      ],
+      "support_pca_std_m": [
+        0.004317006851115664,
+        0.028876736601679297,
+        0.7413325428511579
+      ],
+      "second_over_largest_spread": 0.0015172952308169028,
+      "rms_distance_to_fitted_plane_m": 0.004944539754055167,
+      "pca_min_normal_abs_dot_fitted": 0.9964290327127904
+    },
+    {
+      "call": 4,
+      "source_index": 59,
+      "range_m": 59.56778756923122,
+      "residual_m": -0.14715099334716797,
+      "nx": 0.98075270652771,
+      "source_world_xyz": [
+        2.2804811000823975,
+        31.03443717956543,
+        -1.0427082777023315
+      ],
+      "support_center_world_xyz": [
+        2.7863759994506836,
+        32.817376708984376,
+        -1.1695041477680206
+      ],
+      "support_pca_std_m": [
+        0.001173584331891854,
+        0.024742627669389942,
+        0.6841199040436717
+      ],
+      "second_over_largest_spread": 0.0013080585607395559,
+      "rms_distance_to_fitted_plane_m": 0.002438323564577217,
+      "pca_min_normal_abs_dot_fitted": 0.9962537229269578
+    },
+    {
+      "call": 4,
+      "source_index": 125,
+      "range_m": 59.65769229687056,
+      "residual_m": 0.4242439270019531,
+      "nx": 0.7933341264724731,
+      "source_world_xyz": [
+        2.2258033752441406,
+        31.367610931396484,
+        -0.5014558434486389
+      ],
+      "support_center_world_xyz": [
+        2.787039852142334,
+        32.79737091064453,
+        -0.23679885864257813
+      ],
+      "support_pca_std_m": [
+        0.005298733425857095,
+        0.04134737807523093,
+        0.6897856388111253
+      ],
+      "second_over_largest_spread": 0.003593086346967981,
+      "rms_distance_to_fitted_plane_m": 0.005414902587354393,
+      "pca_min_normal_abs_dot_fitted": 0.9996298937439754
+    },
+    {
+      "call": 4,
+      "source_index": 157,
+      "range_m": 59.62582888969206,
+      "residual_m": 0.1930828094482422,
+      "nx": 0.7933098673820496,
+      "source_world_xyz": [
+        2.323312520980835,
+        31.878177642822266,
+        0.1513940840959549
+      ],
+      "support_center_world_xyz": [
+        2.787039852142334,
+        32.79737091064453,
+        -0.23679885864257813
+      ],
+      "support_pca_std_m": [
+        0.005298733425857095,
+        0.04134737807523093,
+        0.6897856388111253
+      ],
+      "second_over_largest_spread": 0.003593086346967981,
+      "rms_distance_to_fitted_plane_m": 0.005415238956192338,
+      "pca_min_normal_abs_dot_fitted": 0.999628769090744
+    },
+    {
+      "call": 4,
+      "source_index": 158,
+      "range_m": 59.643330870193,
+      "residual_m": 0.25456809997558594,
+      "nx": 0.7933099269866943,
+      "source_world_xyz": [
+        2.2859041690826416,
+        31.727718353271484,
+        0.02504400722682476
+      ],
+      "support_center_world_xyz": [
+        2.787039852142334,
+        32.79737091064453,
+        -0.23679885864257813
+      ],
+      "support_pca_std_m": [
+        0.005298733425861913,
+        0.04134737807523206,
+        0.6897856388111253
+      ],
+      "second_over_largest_spread": 0.0035930863469681774,
+      "rms_distance_to_fitted_plane_m": 0.005415237909707272,
+      "pca_min_normal_abs_dot_fitted": 0.9996287473568732
+    },
+    {
+      "call": 4,
+      "source_index": 190,
+      "range_m": 59.58896096762809,
+      "residual_m": 0.001598358154296875,
+      "nx": 0.7933418154716492,
+      "source_world_xyz": [
+        2.4303674697875977,
+        32.33577346801758,
+        0.7899181246757507
+      ],
+      "support_center_world_xyz": [
+        2.787039852142334,
+        32.79737091064453,
+        -0.23679885864257813
+      ],
+      "support_pca_std_m": [
+        0.005298733425861913,
+        0.04134737807523206,
+        0.6897856388111253
+      ],
+      "second_over_largest_spread": 0.0035930863469681774,
+      "rms_distance_to_fitted_plane_m": 0.005414797104646363,
+      "pca_min_normal_abs_dot_fitted": 0.9996302769512064
+    },
+    {
+      "call": 4,
+      "source_index": 191,
+      "range_m": 59.5913424579482,
+      "residual_m": 0.1025848388671875,
+      "nx": 0.7933197021484375,
+      "source_world_xyz": [
+        2.394913673400879,
+        32.12228775024414,
+        0.53621506690979
+      ],
+      "support_center_world_xyz": [
+        2.787039852142334,
+        32.79737091064453,
+        -0.23679885864257813
+      ],
+      "support_pca_std_m": [
+        0.005298733425861913,
+        0.04134737807523206,
+        0.6897856388111253
+      ],
+      "second_over_largest_spread": 0.0035930863469681774,
+      "rms_distance_to_fitted_plane_m": 0.005415101045255368,
+      "pca_min_normal_abs_dot_fitted": 0.9996292057776537
+    },
+    {
+      "call": 4,
+      "source_index": 192,
+      "range_m": 59.59723038039593,
+      "residual_m": 0.36879730224609375,
+      "nx": 0.793319582939148,
+      "source_world_xyz": [
+        2.322063446044922,
+        31.589502334594727,
+        0.43531334400177
+      ],
+      "support_center_world_xyz": [
+        2.787039852142334,
+        32.79737091064453,
+        -0.23679885864257813
+      ],
+      "support_pca_std_m": [
+        0.005298733425857095,
+        0.04134737807523093,
+        0.6897856388111253
+      ],
+      "second_over_largest_spread": 0.003593086346967981,
+      "rms_distance_to_fitted_plane_m": 0.0054151022105453864,
+      "pca_min_normal_abs_dot_fitted": 0.9996291792458749
+    }
+  ]
+}

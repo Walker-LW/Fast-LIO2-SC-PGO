@@ -1,0 +1,19 @@
+{
+  "invalid_calls": 26,
+  "all_invalid_scans": [
+    "3976",
+    "3984",
+    "3985",
+    "4004",
+    "4005",
+    "4006"
+  ],
+  "first_invalid_call": {
+    "scan_id": "3976",
+    "relative_s": "397.50031328201294",
+    "call": "1",
+    "accepted": "0",
+    "range_rejected": "0"
+  },
+  "last_invalid_relative_s": "400.50028204917908"
+}
